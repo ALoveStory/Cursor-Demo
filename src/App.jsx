@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import SnakeGame from './SnakeGame'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
           </div>
           <div className="hidden md:flex items-center space-x-8">
             <a href="#features" className="text-gray-700 hover:text-purple-600 transition">Features</a>
+            <a href="#game" className="text-gray-700 hover:text-purple-600 transition">Game</a>
             <a href="#about" className="text-gray-700 hover:text-purple-600 transition">About</a>
             <a href="#contact" className="text-gray-700 hover:text-purple-600 transition">Contact</a>
             <button className="px-6 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition shadow-md hover:shadow-lg">
@@ -88,6 +90,20 @@ function App() {
             title="Global Scale"
             description="Deploy worldwide with a single click. Reach users everywhere."
           />
+        </div>
+      </section>
+
+      {/* Snake Game Section */}
+      <section id="game" className="container mx-auto px-6 py-20">
+        <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            Take a Break!
+          </h2>
+          <p className="text-xl text-gray-600">Play a quick game of Snake while you're here</p>
+        </div>
+        
+        <div className="flex justify-center">
+          <SnakeGame />
         </div>
       </section>
 
